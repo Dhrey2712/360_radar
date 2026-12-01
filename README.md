@@ -99,7 +99,7 @@ An autonomous 360-degree ultrasonic radar system built with an **ESP32**, a sing
 
 ---
 
-## 🔧 Troubleshooting
+### 🔧 Troubleshooting
 
 * **Page `http://192.168.4.1` won't load:** Ensure your browser uses `http://` (not `https://`), verify your laptop is connected to `ESP32-Radar-AP`, and test connectivity with `ping 192.168.4.1`.
 * **ESP32 keeps resetting (`Brownout detector was triggered`):** Add a $470\text{ }\mu\text{F}$–$1000\text{ }\mu\text{F}$ capacitor across the breadboard `5V` and `GND` rails, or power the servo from a dedicated 5V battery/adapter with a common ground.
